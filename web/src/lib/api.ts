@@ -1,9 +1,9 @@
 import { supabase } from './supabase'
 
 const AGENT_API_URL =
-  typeof window !== 'undefined' && window.location.port === '8000'
-    ? ''
-    : (import.meta.env.VITE_AGENT_API_URL as string) || ''
+  typeof window !== 'undefined' && window.location.port === '5173'
+    ? (import.meta.env.VITE_AGENT_API_URL as string) || 'http://127.0.0.1:8000'
+    : ''
 
 export async function apiFetch<T = unknown>(
   path: string,
