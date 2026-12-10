@@ -1,0 +1,17 @@
+[project]
+name = "lost-found-detective-agents"
+version = "1.0.0"
+description = "AI Orchestrator and 11-agent backend for The Lost & Found Detective"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 130
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
